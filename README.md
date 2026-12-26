@@ -23,7 +23,7 @@ I'm a B.Tech Computer Science and Engineering student passionate about Data Scie
 
 ## Connect With Me
 
-- *GitHub: https-github.com/mdsohailansari609-dotcom
+- *GitHub: mdsohailansari609-dotcom
 - *LinkedIn: www.linkedin.com/in/md-sohail-ansari-384306398
 
 ---
